@@ -1,0 +1,1 @@
+Quick question: if I restore from the replica, and the replica copied the delete — is that a no?
